@@ -1,0 +1,5 @@
+prueba,puntos_radar,puntos_comunes,umbral,macro_f1,sin_oof,pred_fuera_dominio,n_manglar,n_no_manglar,q25_bloque,q75_bloque
+P3-radar-20251204,523,470,0.317,0.553,,,,,,
+P3-radar-20251216,523,470,0.317,0.533,,,,,,
+P3-ref,523,470,,0.677,53.0,55.0,299.0,171.0,,
+P3b-ref,523,523,,0.816,0.0,25.0,179.0,344.0,0.594,0.843

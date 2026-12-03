@@ -1,0 +1,24 @@
+contraprueba (a): diferencia máxima C11/DpRVI con polsar_puntos 9.50e-07, NaN distintos 0
+huellas 2024-2025: 3623 píxeles, 15 bloques
+contraprueba (b): s2 en el conjunto completo, R2 por bloques mediana 0.363 (gedi_cgsm 0,363)
+principal: 3623 píxeles completos, 15 bloques | s2 R2 0.363 (señal débil) | nisar R2 -0.083 (no predice) | s1 R2 -0.106 (no predice) | s2_nisar R2 0.362 (señal débil) | s2_s1 R2 0.337 (señal débil)
+contraprueba (c): nisar con rh98 barajado, R2 por bloques -0.137
+Spearman con rh98 (principal): C11_16 -0.051 [-0.291; 0.173]; C22_16 -0.005 [-0.192; 0.233]; hhhv_16 -0.022 [-0.290; 0.177]; H_16 0.019 [-0.174; 0.274]; alfa_16 0.031 [-0.157; 0.275]; dprvi_16 0.019 [-0.180; 0.291]
+3x3: 3623 píxeles completos, 15 bloques | s2 R2 0.363 (señal débil) | nisar R2 -0.087 (no predice) | s1 R2 -0.106 (no predice) | s2_nisar R2 0.353 (señal débil) | s2_s1 R2 0.337 (señal débil)
+04dic: 3623 píxeles completos, 15 bloques | s2 R2 0.363 (señal débil) | nisar R2 -0.028 (no predice) | s1 R2 -0.106 (no predice) | s2_nisar R2 0.366 (señal débil) | s2_s1 R2 0.337 (señal débil)
+ variante        a     b  dif_r2_mediana  reps_positivas  supera
+principal    nisar    s2          -0.436               0   False
+principal    nisar    s1           0.030               4   False
+principal       s1 nisar          -0.030               1   False
+principal s2_nisar    s2           0.001               3   False
+principal    s2_s1    s2          -0.012               1   False
+      3x3    nisar    s2          -0.437               0   False
+      3x3    nisar    s1           0.032               4   False
+      3x3       s1 nisar          -0.032               1   False
+      3x3 s2_nisar    s2          -0.001               2   False
+      3x3    s2_s1    s2          -0.012               1   False
+    04dic    nisar    s2          -0.403               0   False
+    04dic    nisar    s1           0.075               5    True
+    04dic       s1 nisar          -0.075               0   False
+    04dic s2_nisar    s2           0.012               3   False
+    04dic    s2_s1    s2          -0.012               1   False

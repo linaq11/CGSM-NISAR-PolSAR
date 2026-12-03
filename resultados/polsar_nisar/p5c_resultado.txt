@@ -1,0 +1,19 @@
+ variante  macro_f1_nisar_serie  macro_f1_s1  macro_f1_nisar_1fecha  macro_f1_union  macro_f1_union_nisar_serie  macro_f1_contraprueba_nisar_serie_barajado
+principal                 0.483        0.525                  0.448           0.662                       0.648                                        0.23
+      3x3                 0.480        0.525                  0.419           0.662                       0.651                                         NaN
+     v1.1                 0.502        0.541                  0.446           0.659                       0.656                                         NaN
+
+ variante contraste           brazo_a      brazo_b     dif  p_perm  mcnemar_b  mcnemar_c  p_mcnemar  p_holm
+principal         a       nisar_serie           s1 -0.0419  0.0444        125        132     0.7083  0.1080
+principal         d       nisar_serie nisar_1fecha  0.0350  0.2882        135         89     0.0026  0.2882
+principal         b union_nisar_serie        union -0.0147  0.0360         19         25     0.4514  0.1080
+      3x3         a       nisar_serie           s1 -0.0453  0.0696        119        130     0.5263     NaN
+      3x3         d       nisar_serie nisar_1fecha  0.0608  0.1504        134         77     0.0001     NaN
+      3x3         b union_nisar_serie        union -0.0116  0.1062         13         21     0.2295     NaN
+     v1.1         a       nisar_serie           s1 -0.0392  0.1192        118        125     0.7004     NaN
+     v1.1         d       nisar_serie nisar_1fecha  0.0563  0.0624        156         87     0.0000     NaN
+     v1.1         b union_nisar_serie        union -0.0029  0.7322         20         13     0.2962     NaN
+
+(a) nisar_serie − s1: -0.042, p de Holm 0.108 -> sin diferencia por la regla
+(d) nisar_serie − nisar_1fecha: +0.035, p de Holm 0.288 -> sin diferencia por la regla
+(b) union_nisar_serie − union: -0.015, p de Holm 0.108 -> sin diferencia por la regla

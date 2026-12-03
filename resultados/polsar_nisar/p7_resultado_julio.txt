@@ -1,0 +1,120 @@
+   fecha pol escala                               norm   n      rho  sesgo_mediano_db  rho_barajado
+20260708  HH    3x3                             sigma0 880 0.967421         -1.230661      0.018004
+20260708  HH    3x3                             gamma0 880 0.966000          0.072701     -0.009066
+20260708  HH  píxel                             sigma0 880 0.913904         -1.187550     -0.006274
+20260708  HH  píxel                             gamma0 880 0.912516          0.119569     -0.045073
+20260708  HV    3x3                             sigma0 880 0.962340         -1.465786     -0.077448
+20260708  HV    3x3                             gamma0 880 0.960696         -0.176152      0.003640
+20260708  HV  píxel                             sigma0 880 0.896669         -1.405358      0.009672
+20260708  HV  píxel                             gamma0 880 0.895647         -0.086080     -0.047471
+20260708  HV    3x3       AUC intacto>abierto GSLC C22 455 0.589345               NaN           NaN
+20260708  HV    3x3 AUC intacto>abierto GCOV HV sigma0 455 0.589325               NaN           NaN
+20260704  HH    3x3                             sigma0 880 0.966679         -1.364653      0.004068
+20260704  HH    3x3                             gamma0 880 0.963654         -0.110000      0.019205
+20260704  HH  píxel                             sigma0 880 0.916470         -1.265313      0.009870
+20260704  HH  píxel                             gamma0 880 0.913670          0.003360      0.008768
+20260704  HV    3x3                             sigma0 880 0.959010         -1.625823     -0.023641
+20260704  HV    3x3                             gamma0 880 0.954042         -0.371164     -0.012904
+20260704  HV  píxel                             sigma0 880 0.894351         -1.597312      0.027709
+20260704  HV  píxel                             gamma0 880 0.890327         -0.358053      0.026466
+20260704  HV    3x3       AUC intacto>abierto GSLC C22 455 0.635698               NaN           NaN
+20260704  HV    3x3 AUC intacto>abierto GCOV HV sigma0 455 0.629767               NaN           NaN
+
+   fecha pol   norm leyenda               clase   n      rho  sesgo_mediano_db
+20260708  HH sigma0    seis                agua 217 0.929020         -1.333963
+20260708  HH sigma0    seis    humedal_herbaceo 139 0.943451         -1.167448
+20260708  HH sigma0    seis   manglar_degradado 137 0.950567         -1.183385
+20260708  HH sigma0    seis     manglar_intacto 179 0.840611         -1.326777
+20260708  HH sigma0    seis                otro  68 0.943238         -1.065315
+20260708  HH sigma0    seis vegetacion_flotante 140 0.956340         -1.078088
+20260708  HH sigma0   cinco             abierto 276 0.948635         -1.181848
+20260708  HH sigma0   cinco                agua 217 0.929020         -1.333963
+20260708  HH sigma0   cinco     manglar_intacto 179 0.840611         -1.326777
+20260708  HH sigma0   cinco                otro  68 0.943238         -1.065315
+20260708  HH sigma0   cinco vegetacion_flotante 140 0.956340         -1.078088
+20260708  HH gamma0    seis                agua 217 0.926991         -0.004623
+20260708  HH gamma0    seis    humedal_herbaceo 139 0.942991          0.121832
+20260708  HH gamma0    seis   manglar_degradado 137 0.948844          0.077873
+20260708  HH gamma0    seis     manglar_intacto 179 0.817752          0.022650
+20260708  HH gamma0    seis                otro  68 0.943772          0.067818
+20260708  HH gamma0    seis vegetacion_flotante 140 0.956935          0.209079
+20260708  HH gamma0   cinco             abierto 276 0.947634          0.093733
+20260708  HH gamma0   cinco                agua 217 0.926991         -0.004623
+20260708  HH gamma0   cinco     manglar_intacto 179 0.817752          0.022650
+20260708  HH gamma0   cinco                otro  68 0.943772          0.067818
+20260708  HH gamma0   cinco vegetacion_flotante 140 0.956935          0.209079
+20260708  HV sigma0    seis                agua 217 0.877730         -1.564196
+20260708  HV sigma0    seis    humedal_herbaceo 139 0.927061         -1.536241
+20260708  HV sigma0    seis   manglar_degradado 137 0.908600         -1.622729
+20260708  HV sigma0    seis     manglar_intacto 179 0.806731         -1.444841
+20260708  HV sigma0    seis                otro  68 0.937436         -1.393687
+20260708  HV sigma0    seis vegetacion_flotante 140 0.937539         -1.319857
+20260708  HV sigma0   cinco             abierto 276 0.917864         -1.569147
+20260708  HV sigma0   cinco                agua 217 0.877730         -1.564196
+20260708  HV sigma0   cinco     manglar_intacto 179 0.806731         -1.444841
+20260708  HV sigma0   cinco                otro  68 0.937436         -1.393687
+20260708  HV sigma0   cinco vegetacion_flotante 140 0.937539         -1.319857
+20260708  HV gamma0    seis                agua 217 0.871896         -0.221959
+20260708  HV gamma0    seis    humedal_herbaceo 139 0.926811         -0.240291
+20260708  HV gamma0    seis   manglar_degradado 137 0.906374         -0.376432
+20260708  HV gamma0    seis     manglar_intacto 179 0.777009         -0.100003
+20260708  HV gamma0    seis                otro  68 0.934725         -0.060761
+20260708  HV gamma0    seis vegetacion_flotante 140 0.937924         -0.039780
+20260708  HV gamma0   cinco             abierto 276 0.917929         -0.280339
+20260708  HV gamma0   cinco                agua 217 0.871896         -0.221959
+20260708  HV gamma0   cinco     manglar_intacto 179 0.777009         -0.100003
+20260708  HV gamma0   cinco                otro  68 0.934725         -0.060761
+20260708  HV gamma0   cinco vegetacion_flotante 140 0.937924         -0.039780
+20260704  HH sigma0    seis                agua 217 0.946693         -1.563583
+20260704  HH sigma0    seis    humedal_herbaceo 139 0.933764         -1.200408
+20260704  HH sigma0    seis   manglar_degradado 137 0.942563         -1.221722
+20260704  HH sigma0    seis     manglar_intacto 179 0.828877         -1.257137
+20260704  HH sigma0    seis                otro  68 0.948773         -1.331405
+20260704  HH sigma0    seis vegetacion_flotante 140 0.962415         -1.363615
+20260704  HH sigma0   cinco             abierto 276 0.938292         -1.216988
+20260704  HH sigma0   cinco                agua 217 0.946693         -1.563583
+20260704  HH sigma0   cinco     manglar_intacto 179 0.828877         -1.257137
+20260704  HH sigma0   cinco                otro  68 0.948773         -1.331405
+20260704  HH sigma0   cinco vegetacion_flotante 140 0.962415         -1.363615
+20260704  HH gamma0    seis                agua 217 0.946426         -0.321869
+20260704  HH gamma0    seis    humedal_herbaceo 139 0.932410          0.094510
+20260704  HH gamma0    seis   manglar_degradado 137 0.942889          0.098915
+20260704  HH gamma0    seis     manglar_intacto 179 0.785918         -0.012219
+20260704  HH gamma0    seis                otro  68 0.947017         -0.027608
+20260704  HH gamma0    seis vegetacion_flotante 140 0.962056         -0.114623
+20260704  HH gamma0   cinco             abierto 276 0.936794          0.096712
+20260704  HH gamma0   cinco                agua 217 0.946426         -0.321869
+20260704  HH gamma0   cinco     manglar_intacto 179 0.785918         -0.012219
+20260704  HH gamma0   cinco                otro  68 0.947017         -0.027608
+20260704  HH gamma0   cinco vegetacion_flotante 140 0.962056         -0.114623
+20260704  HV sigma0    seis                agua 217 0.928411         -1.680984
+20260704  HV sigma0    seis    humedal_herbaceo 139 0.885880         -1.666905
+20260704  HV sigma0    seis   manglar_degradado 137 0.908530         -1.613397
+20260704  HV sigma0    seis     manglar_intacto 179 0.800144         -1.530403
+20260704  HV sigma0    seis                otro  68 0.926862         -1.644126
+20260704  HV sigma0    seis vegetacion_flotante 140 0.950751         -1.588034
+20260704  HV sigma0   cinco             abierto 276 0.894634         -1.632830
+20260704  HV sigma0   cinco                agua 217 0.928411         -1.680984
+20260704  HV sigma0   cinco     manglar_intacto 179 0.800144         -1.530403
+20260704  HV sigma0   cinco                otro  68 0.926862         -1.644126
+20260704  HV sigma0   cinco vegetacion_flotante 140 0.950751         -1.588034
+20260704  HV gamma0    seis                agua 217 0.928361         -0.467663
+20260704  HV gamma0    seis    humedal_herbaceo 139 0.879329         -0.401586
+20260704  HV gamma0    seis   manglar_degradado 137 0.897105         -0.254251
+20260704  HV gamma0    seis     manglar_intacto 179 0.752083         -0.322703
+20260704  HV gamma0    seis                otro  68 0.918082         -0.402020
+20260704  HV gamma0    seis vegetacion_flotante 140 0.951801         -0.324021
+20260704  HV gamma0   cinco             abierto 276 0.885921         -0.332894
+20260704  HV gamma0   cinco                agua 217 0.928361         -0.467663
+20260704  HV gamma0   cinco     manglar_intacto 179 0.752083         -0.322703
+20260704  HV gamma0   cinco                otro  68 0.918082         -0.402020
+20260704  HV gamma0   cinco vegetacion_flotante 140 0.951801         -0.324021
+
+20260708 HH, 3x3, sigma0: rho 0.967, rango de sesgos entre seis clases 0.27 dB -> intercambiables
+20260708 HH, 3x3, sigma0: rho 0.967, rango de sesgos entre cinco clases 0.27 dB -> intercambiables
+20260708 HV, 3x3, sigma0: rho 0.962, rango de sesgos entre seis clases 0.30 dB -> intercambiables
+20260708 HV, 3x3, sigma0: rho 0.962, rango de sesgos entre cinco clases 0.25 dB -> intercambiables
+20260704 HH, 3x3, sigma0: rho 0.967, rango de sesgos entre seis clases 0.36 dB -> intercambiables
+20260704 HH, 3x3, sigma0: rho 0.967, rango de sesgos entre cinco clases 0.35 dB -> intercambiables
+20260704 HV, 3x3, sigma0: rho 0.959, rango de sesgos entre seis clases 0.15 dB -> intercambiables
+20260704 HV, 3x3, sigma0: rho 0.959, rango de sesgos entre cinco clases 0.15 dB -> intercambiables

@@ -1,0 +1,9 @@
+comparacion,n,acuerdo,desacuerdo_cantidad,desacuerdo_asignacion,kappa_no_reportado,n_ref_abierto,acuerdo_ref_abierto,acuerdo_etq_abierto,n_ref_agua,acuerdo_ref_agua,acuerdo_etq_agua,n_ref_manglar_intacto,acuerdo_ref_manglar_intacto,acuerdo_etq_manglar_intacto,n_ref_otro,acuerdo_ref_otro,acuerdo_etq_otro,n_ref_vegetacion_flotante,acuerdo_ref_vegetacion_flotante,acuerdo_etq_vegetacion_flotante,n_ref_manglar,acuerdo_ref_manglar,acuerdo_etq_manglar,n_ref_no_manglar,acuerdo_ref_no_manglar,acuerdo_etq_no_manglar,n_ref_manglar_degradado,acuerdo_ref_manglar_degradado,acuerdo_etq_manglar_degradado
+"Corine 2024, v1.3",297,0.495,0.141,0.364,0.342,79.0,0.443,0.5,84.0,0.595,0.617,70.0,0.757,0.541,44.0,0.091,0.286,20.0,0.25,0.147,,,,,,,,,
+"Corine 2024, v1.1",297,0.492,0.155,0.354,0.341,79.0,0.532,0.525,84.0,0.512,0.632,70.0,0.757,0.546,44.0,0.091,0.286,20.0,0.2,0.105,,,,,,,,,
+"Corine 2024, v1.3 sin borde",224,0.522,0.156,0.321,0.37,53.0,0.491,0.52,61.0,0.574,0.648,64.0,0.812,0.598,34.0,0.088,0.333,12.0,0.083,0.042,,,,,,,,,
+"Corine 2024, v1.3 sin 411, 421 ni 333",233,0.494,0.227,0.279,0.326,15.0,0.2,0.079,84.0,0.595,0.746,70.0,0.757,0.582,44.0,0.091,0.5,20.0,0.25,0.172,,,,,,,,,
+"Corine 2022, v1.3",295,0.475,0.159,0.366,0.323,83.0,0.398,0.471,79.0,0.62,0.605,59.0,0.746,0.449,46.0,0.087,0.333,28.0,0.357,0.294,,,,,,,,,
+"INVEMAR 2018, extensión (880 puntos, v1.3)",880,0.744,0.24,0.016,0.349,,,,,,,,,,,,,,,,105.0,0.933,0.31,775.0,0.719,0.988,,,
+"INVEMAR 2018, condición, principal, perturbación baja = intacto",97,0.794,0.041,0.165,0.115,,,,,,,86.0,0.86,0.902,,,,,,,,,,,,,11.0,0.273,0.2
+"INVEMAR 2018, condición, perturbación baja = degradado",97,0.711,0.041,0.247,0.004,,,,,,,78.0,0.846,0.805,,,,,,,,,,,,,19.0,0.158,0.2

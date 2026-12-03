@@ -1,0 +1,7 @@
+                                variante   n  n_bloques       rho     ic_lo    ic_hi  n_cambio  n_estable  auc_cambio_estable  rho_barajado  mediana_dndvi
+principal: 6-dic, agua + flotante, píxel 147         11 -0.180526 -0.279548 0.067388        30         53            0.401258     -0.039891       0.088175
+                 3-dic en lugar de 6-dic  69          7 -0.010230 -0.461010 0.191959        21         16            0.467262      0.162368       0.103989
+                                 C22 3x3 147         11 -0.165948 -0.265176 0.074827        30         53            0.403145     -0.089404       0.088175
+                solo vegetación flotante  75          6 -0.013343 -0.123746 0.298802        11         28            0.506494      0.162873       0.077608
+
+Regla preregistrada, principal: no lo sigue

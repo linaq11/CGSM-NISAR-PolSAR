@@ -1,0 +1,10 @@
+variante,contraste,brazo_a,brazo_b,dif,p_perm,mcnemar_b,mcnemar_c,p_mcnemar,p_holm
+principal,a,nisar_serie,s1,-0.0419,0.0444,125,132,0.7083,0.108
+principal,d,nisar_serie,nisar_1fecha,0.035,0.2882,135,89,0.0026,0.2882
+principal,b,union_nisar_serie,union,-0.0147,0.036,19,25,0.4514,0.108
+3x3,a,nisar_serie,s1,-0.0453,0.0696,119,130,0.5263,
+3x3,d,nisar_serie,nisar_1fecha,0.0608,0.1504,134,77,0.0001,
+3x3,b,union_nisar_serie,union,-0.0116,0.1062,13,21,0.2295,
+v1.1,a,nisar_serie,s1,-0.0392,0.1192,118,125,0.7004,
+v1.1,d,nisar_serie,nisar_1fecha,0.0563,0.0624,156,87,0.0,
+v1.1,b,union_nisar_serie,union,-0.0029,0.7322,20,13,0.2962,

@@ -1,0 +1,96 @@
+                                                    comparacion   n  acuerdo  desacuerdo_cantidad  desacuerdo_asignacion
+                                              Corine 2024, v1.3 297    0.495                0.141                  0.364
+                                              Corine 2024, v1.1 297    0.492                0.155                  0.354
+                                    Corine 2024, v1.3 sin borde 224    0.522                0.156                  0.321
+                          Corine 2024, v1.3 sin 411, 421 ni 333 233    0.494                0.227                  0.279
+                                              Corine 2022, v1.3 295    0.475                0.159                  0.366
+                     INVEMAR 2018, extensión (880 puntos, v1.3) 880    0.744                0.240                  0.016
+INVEMAR 2018, condición, principal, perturbación baja = intacto  97    0.794                0.041                  0.165
+         INVEMAR 2018, condición, perturbación baja = degradado  97    0.711                0.041                  0.247
+
+Corine 2024, v1.3
+                         etq_abierto  etq_agua  etq_manglar_intacto  etq_otro  etq_vegetacion_flotante
+ref_abierto                       35        19                   14         6                        5
+ref_agua                           4        50                    7         2                       21
+ref_manglar_intacto                8         6                   53         0                        3
+ref_otro                          16         3                   21         4                        0
+ref_vegetacion_flotante            7         3                    3         2                        5
+
+Corine 2024, v1.1
+                         etq_abierto  etq_agua  etq_manglar_intacto  etq_otro  etq_vegetacion_flotante
+ref_abierto                       42        14                   13         6                        4
+ref_agua                           6        43                    7         2                       26
+ref_manglar_intacto                8         6                   53         0                        3
+ref_otro                          15         3                   21         4                        1
+ref_vegetacion_flotante            9         2                    3         2                        4
+
+Corine 2024, v1.3 sin borde
+                         etq_abierto  etq_agua  etq_manglar_intacto  etq_otro  etq_vegetacion_flotante
+ref_abierto                       26        12                    7         4                        4
+ref_agua                           3        35                    6         1                       16
+ref_manglar_intacto                4         5                   52         0                        3
+ref_otro                          11         1                   19         3                        0
+ref_vegetacion_flotante            6         1                    3         1                        1
+
+Corine 2024, v1.3 sin 411, 421 ni 333
+                         etq_abierto  etq_agua  etq_manglar_intacto  etq_otro  etq_vegetacion_flotante
+ref_abierto                        3         5                    7         0                        0
+ref_agua                           4        50                    7         2                       21
+ref_manglar_intacto                8         6                   53         0                        3
+ref_otro                          16         3                   21         4                        0
+ref_vegetacion_flotante            7         3                    3         2                        5
+
+Corine 2022, v1.3
+                         etq_abierto  etq_agua  etq_manglar_intacto  etq_otro  etq_vegetacion_flotante
+ref_abierto                       33        18                   23         4                        5
+ref_agua                           6        49                    6         2                       16
+ref_manglar_intacto                6         6                   44         0                        3
+ref_otro                          18         4                   20         4                        0
+ref_vegetacion_flotante            7         4                    5         2                       10
+
+INVEMAR 2018, extensión (880 puntos, v1.3)
+                etq_manglar  etq_no_manglar
+ref_manglar              98               7
+ref_no_manglar          218             557
+
+INVEMAR 2018, condición, principal, perturbación baja = intacto
+                       etq_manglar_intacto  etq_manglar_degradado
+ref_manglar_intacto                     74                     12
+ref_manglar_degradado                    8                      3
+
+INVEMAR 2018, condición, perturbación baja = degradado
+                       etq_manglar_intacto  etq_manglar_degradado
+ref_manglar_intacto                     66                     12
+ref_manglar_degradado                   16                      3
+
+Puntos en 'por verificar' de INVEMAR (excluidos de la condición): 1
+Descriptivo: sin regla de decisión (ver preregistro).
+
+EXPLORATORIO (posterior a los resultados)
+Códigos Corine 2024 de los puntos etiquetados manglar intacto (v1.3):
+codigo_clc  leyenda                                         
+31112       Bosque Denso Alto Inundable                         53
+3133        Bosque Fragmentado por degradacion                   7
+3221        Arbustal denso                                       7
+521         Lagunas Costeras                                     7
+3132        Bosque Fragmentado con Vegetacion Secundaria         5
+421         Pantanos Costeros                                    5
+323         Vegetacion Secundaria o en transicion                4
+413         Vegetacion Acuatica Sobre Cuerpos de Agua            3
+244         Mosaico de Pastos con Espacios Naturales             3
+243         Mosaico de Cultivos, Pastos y Espacios Naturales     1
+3222        Arbustal abierto                                     1
+333         Tierras Desnudas y Degradadas                        1
+411         Zonas Pantanosas                                     1
+
+Puntos etiquetados manglar fuera de INVEMAR 2018: 218; dentro de la envolvente convexa del mapa: 190; a 100 m o menos de un polígono: 76; a 500 m o menos: 143; a más de 1 km: 55
+
+Condición INVEMAR frente a etiqueta (v1.3):
+clase_final                                                  manglar_degradado  manglar_intacto
+cob2018                                                                                        
+Bosque de manglar con grado de perturbación alto                             0                5
+Bosque de manglar con grado de perturbación bajo                             0                8
+Bosque de manglar con grado de perturbación moderado                         2                1
+Bosque de manglar en buen estado                                            12               66
+Parches dispersos de manglar con grado de perturbación bajo                  0                1
+Parches dispersos de manglar en buen estado                                  1                1

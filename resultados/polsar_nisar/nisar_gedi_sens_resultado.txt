@@ -1,0 +1,23 @@
+contraprueba (a): unión recupera 3624 de 3624 huellas (100.0 %)
+contraprueba (c): filtro imposible, 0 huellas
+elev_lowestmode - digital_elevation_model: mediana -2.50 m, p5 -12.98, p95 4.19; |dif| >= 50 m: 0 huellas
+F0: 3624 huellas antes de agrupar por píxel
+F0: 3623 píxeles, 15 bloques, rh98 mediana 9.4 m | s2 R2 0.363 (señal débil) | nisar R2 -0.083 (no predice) | s1 R2 -0.106 (no predice) | s2_nisar R2 0.362 (señal débil) | s2_s1 R2 0.337 (señal débil)
+contraprueba (b): F0 reproduce 3.623 píxeles y s2 0.363
+F1: 581 huellas antes de agrupar por píxel
+F1: 581 píxeles, 14 bloques, rh98 mediana 11.6 m | s2 R2 0.073 (no predice) | nisar R2 -0.114 (no predice) | s1 R2 -0.283 (no predice) | s2_nisar R2 0.119 (no predice) | s2_s1 R2 0.082 (no predice)
+contraprueba (d), F1: nisar con rh98 barajado R2 -0.260
+F1: regla P11s, NISAR sigue en no predice
+F2: 121 huellas antes de agrupar por píxel
+F2: 121 píxeles, 6 bloques: no evaluable por la regla
+conjunto        a     b  dif_r2_mediana  reps_positivas  supera
+      F0    nisar    s2          -0.436               0   False
+      F0    nisar    s1           0.030               4   False
+      F0       s1 nisar          -0.030               1   False
+      F0 s2_nisar    s2           0.001               3   False
+      F0    s2_s1    s2          -0.012               1   False
+      F1    nisar    s2          -0.209               0   False
+      F1    nisar    s1           0.161               5    True
+      F1       s1 nisar          -0.161               0   False
+      F1 s2_nisar    s2           0.045               5   False
+      F1    s2_s1    s2           0.011               4   False

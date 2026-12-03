@@ -1,0 +1,16 @@
+variante,a,b,dif_r2_mediana,reps_positivas,supera
+principal,nisar,s2,-0.436,0,False
+principal,nisar,s1,0.03,4,False
+principal,s1,nisar,-0.03,1,False
+principal,s2_nisar,s2,0.001,3,False
+principal,s2_s1,s2,-0.012,1,False
+3x3,nisar,s2,-0.437,0,False
+3x3,nisar,s1,0.032,4,False
+3x3,s1,nisar,-0.032,1,False
+3x3,s2_nisar,s2,-0.001,2,False
+3x3,s2_s1,s2,-0.012,1,False
+04dic,nisar,s2,-0.403,0,False
+04dic,nisar,s1,0.075,5,True
+04dic,s1,nisar,-0.075,0,False
+04dic,s2_nisar,s2,0.012,3,False
+04dic,s2_s1,s2,-0.012,1,False

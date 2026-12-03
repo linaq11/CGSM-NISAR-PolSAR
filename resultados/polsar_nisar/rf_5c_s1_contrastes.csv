@@ -1,0 +1,16 @@
+variante,contraste,brazo_a,brazo_b,dif,p_perm,mcnemar_b,mcnemar_c,p_mcnemar,p_holm
+principal,a,nisar,s1,-0.0769,0.038,125,178,0.0028,0.114
+principal,b,union_nisar,union,-0.0078,0.4978,17,20,0.7428,0.9376
+principal,c,union_s1,union,-0.0054,0.4688,18,18,1.0,0.9376
+04dic,a,nisar,s1,-0.1138,0.0016,103,192,0.0,
+04dic,b,union_nisar,union,-0.0068,0.4258,16,17,1.0,
+04dic,c,union_s1,union,-0.0054,0.4688,18,18,1.0,
+2fechas,a,nisar,s1,-0.0831,0.0812,117,176,0.0007,
+2fechas,b,union_nisar,union,-0.005,0.6454,20,24,0.6516,
+2fechas,c,union_s1,union,-0.0054,0.4688,18,18,1.0,
+3x3,a,nisar,s1,-0.1061,0.0104,119,187,0.0001,
+3x3,b,union_nisar,union,-0.0075,0.4974,22,26,0.6655,
+3x3,c,union_s1,union,-0.0054,0.4688,18,18,1.0,
+v1.1,a,nisar,s1,-0.0955,0.027,122,198,0.0,
+v1.1,b,union_nisar,union,0.003,0.535,18,10,0.1849,
+v1.1,c,union_s1,union,0.0086,0.2324,23,9,0.0201,

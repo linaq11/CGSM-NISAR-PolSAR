@@ -1,0 +1,6 @@
+F0: 3623 píxeles, clases {4: 3184, 3: 439}
+contraprueba: F0 s2 0.363 (P11 0,363)
+A, solo intacto: 3184 píxeles, 15 bloques, s2 0.281, nisar -0.112
+B, 581 al azar: s2 mediana de sorteos 0.302
+C, 581 con composición de F1: s2 mediana de sorteos 0.260
+regla P11c: calidad de las huellas: B y C >= 0,25

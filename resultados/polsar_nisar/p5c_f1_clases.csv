@@ -1,0 +1,16 @@
+variante,brazo,abierto,agua,manglar_intacto,otro,vegetacion_flotante
+principal,nisar_serie,0.631,0.763,0.636,0.022,0.364
+principal,s1,0.577,0.789,0.597,0.123,0.539
+principal,nisar_1fecha,0.624,0.696,0.576,0.094,0.251
+principal,union,0.722,0.802,0.749,0.491,0.547
+principal,union_nisar_serie,0.715,0.8,0.744,0.436,0.543
+3x3,nisar_serie,0.625,0.741,0.663,0.021,0.349
+3x3,s1,0.577,0.789,0.597,0.123,0.539
+3x3,nisar_1fecha,0.595,0.689,0.598,0.056,0.157
+3x3,union,0.722,0.802,0.749,0.491,0.547
+3x3,union_nisar_serie,0.719,0.784,0.742,0.468,0.54
+v1.1,nisar_serie,0.67,0.75,0.65,0.048,0.391
+v1.1,s1,0.624,0.784,0.62,0.127,0.551
+v1.1,nisar_1fecha,0.633,0.664,0.556,0.121,0.254
+v1.1,union,0.714,0.783,0.745,0.481,0.571
+v1.1,union_nisar_serie,0.725,0.8,0.753,0.427,0.575

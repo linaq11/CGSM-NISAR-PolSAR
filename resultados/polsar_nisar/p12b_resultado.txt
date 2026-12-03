@@ -1,0 +1,22 @@
+                 variante                     conjunto     dprvi   n  bloques                                                nota
+principal: todos los v003 herbácea, degradado, intacto     dprvi 116        4 no evaluable (menos de 300 disparos o de 8 bloques)
+principal: todos los v003 herbácea, degradado, intacto dprvi_3x3 116        4 no evaluable (menos de 300 disparos o de 8 bloques)
+principal: todos los v003                 solo manglar     dprvi  96        4 no evaluable (menos de 300 disparos o de 8 bloques)
+principal: todos los v003                 solo manglar dprvi_3x3  96        4 no evaluable (menos de 300 disparos o de 8 bloques)
+60 días o menos del radar herbácea, degradado, intacto     dprvi 115        3 no evaluable (menos de 300 disparos o de 8 bloques)
+60 días o menos del radar herbácea, degradado, intacto dprvi_3x3 115        3 no evaluable (menos de 300 disparos o de 8 bloques)
+60 días o menos del radar                 solo manglar     dprvi  95        3 no evaluable (menos de 300 disparos o de 8 bloques)
+60 días o menos del radar                 solo manglar dprvi_3x3  95        3 no evaluable (menos de 300 disparos o de 8 bloques)
+
+        n  cover   rh100  dprvi
+clase                          
+2      20  0.012   4.151  0.372
+3       6  0.050   4.096  0.313
+4      90  0.799  17.895  0.468
+
+contraprueba (b): cover barajado, rho = -0.027
+desfase al radar (días), principal: mediana -46, rango -134 a -40
+Regla preregistrada, principal (píxel, herbácea + degradado + intacto): no evaluable
+
+Embudo de filtros: en el AOI 11518; calidad rel3 == 1 771; degrade_flag == 0 457; sensibilidad >= 0,95 151
+Sensibilidad posterior a la revisión (herbácea + degradado + intacto): bandera rel2: 253 disparos en 6 bloques; sin bandera: 267 disparos en 6 bloques

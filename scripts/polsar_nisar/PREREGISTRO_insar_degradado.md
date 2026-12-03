@@ -1,0 +1,21 @@
+# Preregistro: fase interferométrica sobre manglar degradado (par NISAR 4 a 16 de diciembre de 2025)
+
+Fijado el 3 de noviembre de 2026, antes de formar el interferograma. Nota de la auditoría: esa prelación no se puede verificar en disco, porque el archivo se modificó después para añadir el resultado y no se guardó la versión previa.
+
+1. **Pregunta.** Sobre el manglar degradado, ¿la fase del par de 12 días (HH, frecuencia A, trayectoria 11) es una señal espacialmente ordenada y de magnitud compatible con un cambio del nivel del agua, como reportan Hong et al. (2015) y Jaramillo et al. (2018) para la CGSM con ALOS, o es ruido?
+2. **Ya conocido, no se prueba.** La coherencia: el 74 % de los puntos de degradado supera 0,5 en este par (coherencia_por_clase.csv).
+3. **Procedimiento.** Interferograma HH multilook a 25 m (bloques de 5 x 5), máscara de coherencia mayor de 0,5 (ventana de 15 x 15), desenrollado con skimage.restoration.unwrap_phase sobre la máscara. Ionosfera por división del espectro con la frecuencia B (las dos fases en la grilla de 40 m, filtro paso bajo de 2 km); si la frecuencia B no da una fase desenrollable, se usa una rampa plana ajustada sobre los píxeles coherentes y se declara. Conversión a cambio vertical equivalente: Δh = Δφ λ / (4π cos θ), con λ y θ del producto.
+4. **Criterios.** C1, orden espacial: correlación entre la fase corregida de cada píxel coherente de degradado y la media de sus 8 vecinos de al menos 0,5. C2, magnitud: rango 5 a 95 % del cambio vertical equivalente en degradado de 50 cm o menos. Se considera que la fase "funciona" sobre degradado solo si se cumplen C1 y C2. Manglar intacto y humedal herbáceo se reportan como contraste, sin criterio.
+5. **Límite declarado.** Con un solo par no se separa el nivel del agua de la troposfera residual ni se valida contra un nivel medido dentro del humedal; el nivel del río (IDEAM) entre las dos fechas se reporta como contexto, no como criterio.
+
+## Resultado (3 de noviembre de 2026, 11_insar_degradado.py, corrida con la fórmula ionosférica corregida)
+
+La primera corrida tenía mal la fórmula de división del espectro: restaba de más la fase de la frecuencia B, de modo que quitaba una versión escalada de la fase no dispersiva y no la ionosfera. La encontró la auditoría y se corrigió (iono = (φA fA − a fA²) / fA, con a = (φA fA − φB fB) / (fA² − fB²)); la fórmula corregida devuelve 1 con 1 rad de ionosfera pura y 0 con 1 rad no dispersivo. Las cifras de abajo son de la corrida corregida.
+
+- Los dos criterios se cumplen en el papel (C1 = 1,000; C2 = 32,3 cm), pero ninguno discrimina: dan casi lo mismo en manglar intacto (1,000; 32,3 cm) y en humedal herbáceo (1,000; 29,3 cm).
+- C1 no discrimina por diseño: la ventana móvil de 3 x 3 bloques hace que píxeles vecinos compartan datos, y con esa misma cadena el ruido blanco de fase ya da C1 = 0,56 (prueba de la auditoría). El valor cercano a 1 viene de esa ventana y de la suavidad de la fase a gran escala.
+- C2 lo explican en buena parte los desfases entre las 33.912 islas en que el desenrollado partió la máscara (dos tercios de la varianza en degradado, según la auditoría), que mezclan saltos de ciclo con señal real de gran escala. En la mayor región conexa el rango baja a 4,2 cm en degradado, 5,4 cm en intacto y 4,2 cm en humedal; tampoco ahí hay diferencia entre clases. Un ciclo equivale a 16,3 cm verticales con 42,2 grados de incidencia.
+- La ionosfera estimada con la fórmula corregida, en la región coherente común a A y B a 200 m (2.852 celdas, unos 114 km²), tiene un rango 5 a 95 % de 14,7 cm equivalentes, del orden de un ciclo; la división del espectro amplifica el ruido unas 11 veces y la región es pequeña frente al área.
+- Lo que sí discrimina, sin interferograma: el 70,5 % de los píxeles de degradado del mapa 2025 es coherente, frente al 34,3 % del humedal y el 19,1 % del intacto.
+- Veredicto: la prueba de fase no es concluyente. Continúa en PREREGISTRO_insar_serie.md, con desenrollado SNAPHU, ionosfera sobre toda el área y la serie de pares.
+- Desviación declarada: las fases A y B para la ionosfera se formaron a 200 m y no a 40 m como decía el punto 3, porque la frecuencia B tiene 40 m solo en la dirección este-oeste y a 40 m tenía apenas 8 looks.

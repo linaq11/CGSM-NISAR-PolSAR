@@ -1,0 +1,19 @@
+                                        variante  n_flot  n_int      auc    ic_lo    ic_hi
+                 principal: |LR| centrado, píxel     140    179 0.609018 0.542728 0.670155
+                              sin centrar, píxel     140    179 0.594214 0.526133 0.656869
+                                   centrado, 3x3     140    179 0.603272 0.537426 0.667760
+ principal, IC por bloques de 12 km (23 bloques)     140    179 0.609018 0.549277 0.652436
+         flotante frente a agua, centrado, píxel     140    217 0.511685 0.449967 0.573077
+contraprueba: etiquetas barajadas (media de 200)     140    179 0.499007 0.436286 0.554228
+
+percentil 95 de |LR| en manglar intacto: 1.294 dB
+                  c   n  mediana_abs_lr  frac_sobre_p95_intacto  mediana_lr_estacional  auc_vs_intacto_exploratorio  hv_medio_mediana_db_exploratorio
+               agua 217        0.568786                0.119816               1.393969                     0.605141                        -24.950121
+   humedal_herbaceo 139        0.524716                0.086331               0.626736                     0.567099                        -16.511533
+  manglar_degradado 137        0.522229                0.109489               1.091463                     0.576887                        -16.608928
+    manglar_intacto 179        0.396202                0.050279               0.711109                     0.500000                        -15.777220
+               otro  68        0.567594                0.132353               0.825976                     0.604913                        -17.882202
+vegetacion_flotante 140        0.577065                0.200000               1.201617                     0.609018                        -23.285454
+
+Mediana de LR sin centrar (desfase entre fechas): -0.160 dB
+Regla preregistrada, principal: señal débil

@@ -1,0 +1,5 @@
+conjunto,dprvi,n,bloques,rho_cover,ic_cover,rho_pai,ic_pai,rho_rh100_m,ic_rh100_m,dif_cover_rh100,ic_dif_cover,dif_pai_rh100,ic_dif_pai
+"principal: herbácea, degradado, intacto",dprvi,6004,21,0.119,-0.095 a 0.342,0.119,-0.095 a 0.342,0.155,-0.100 a 0.405,-0.036,-0.105 a 0.022,-0.036,-0.105 a 0.021
+"principal: herbácea, degradado, intacto",dprvi_3x3,6004,21,0.12,-0.110 a 0.355,0.12,-0.110 a 0.355,0.157,-0.113 a 0.423,-0.037,-0.108 a 0.022,-0.038,-0.108 a 0.022
+secundario: solo manglar,dprvi,5644,21,0.065,-0.149 a 0.292,0.065,-0.149 a 0.292,0.083,-0.176 a 0.332,-0.017,-0.070 a 0.038,-0.018,-0.070 a 0.038
+secundario: solo manglar,dprvi_3x3,5644,21,0.063,-0.168 a 0.302,0.062,-0.168 a 0.302,0.081,-0.196 a 0.345,-0.018,-0.071 a 0.040,-0.018,-0.071 a 0.040

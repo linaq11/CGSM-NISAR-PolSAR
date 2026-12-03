@@ -1,0 +1,6 @@
+fecha,variante,umbral,n_manglar,n_no_manglar,macro_f1,q25_bloque,q75_bloque
+óptica,"RF unión 94 variables, cinco clases v1.1",,178,320,0.813,0.594,0.843
+20251216,píxel,0.317,179,344,0.653,0.517,0.699
+20251216,media 3x3,0.314,179,344,0.644,0.499,0.675
+20251204,píxel,0.317,179,344,0.676,0.572,0.733
+20251204,media 3x3,0.311,179,344,0.665,0.561,0.697
