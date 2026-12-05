@@ -1,4 +1,4 @@
-# Discriminación de estados estructurales del manglar en la Ciénaga Grande de Santa Marta mediante polarimetría dual-pol de NISAR en banda L: comparación con Sentinel-1 y datos ópticos
+# Discriminación de estados estructurales del manglar en la Ciénaga Grande de Santa Marta mediante polarimetría dual-pol de NISAR en banda L: comparación con Sentinel-1, Sentinel-2 y AlphaEarth
 
 Código, resultados agregados y figuras de un estudio de teledetección radar desarrollado en la Maestría en Geomática de la Universidad Nacional de Colombia (2026).
 
@@ -8,14 +8,14 @@ Código, resultados agregados y figuras de un estudio de teledetección radar de
 
 El estudio evalúa la capacidad de la polarimetría dual-pol de NISAR en banda L para discriminar estados estructurales del manglar de la Ciénaga Grande de Santa Marta (CGSM), mediante la descomposición H/alfa y el índice de vegetación dual-pol (DpRVI). El análisis comprende cuatro adquisiciones GSLC de NISAR, una serie de 14 productos GCOV, 880 puntos de referencia y contrastes definidos antes del procesamiento. El desempeño de NISAR se compara con Sentinel-1 en banda C y con Sentinel-2 combinado con AlphaEarth Foundations, y la interpretación estructural se contrasta con estimaciones independientes de altura y cobertura del dosel de GEDI.
 
-**Pregunta de investigación:** ¿qué estados estructurales del manglar de la CGSM discrimina la polarimetría dual-pol de NISAR en banda L, y cuál es su aporte respecto a Sentinel-1 en banda C y a los datos ópticos?
+**Pregunta de investigación:** ¿qué estados estructurales del manglar de la CGSM pueden discriminarse mediante la polarimetría dual-pol y la coherencia interferométrica de NISAR en banda L y cuál es su aporte respecto a Sentinel-1 en banda C y a Sentinel-2 combinado con AlphaEarth?
 
 ## Principales resultados
 
 - **Bosque muerto en pie.** Presentó menores valores de alfa, entropía y DpRVI que la vegetación herbácea en las cuatro adquisiciones y ambas geometrías orbitales. La respuesta contradice la hipótesis del doble rebote y es compatible con dispersión superficial.
 - **DpRVI.** Se correlacionó con la fracción de copa leñosa interpretada (rho de 0,55 y 0,56) y discriminó el manglar intacto de una clase abierta que agrupa manglar degradado y humedal herbáceo (AUC de 0,83 a 0,84). La discriminación entre esas dos coberturas fue limitada.
 - **Comparación entre sensores.** Las diferencias entre NISAR y Sentinel-1 no fueron significativas tras la corrección de Holm, lo que no demuestra que rindan igual. Ninguno de los radares mejoró la clasificación basada en Sentinel-2 y AlphaEarth.
-- **Evaluación con GEDI.** NISAR y Sentinel-1 no predijeron la altura del dosel de GEDI bajo los criterios establecidos. La asociación entre el DpRVI y la cobertura de GEDI L2B no alcanzó el umbral preregistrado (rho de 0,119; IC del 95 % de −0,095 a 0,342), aunque el intervalo no descarta una relación moderada.
+- **Evaluación con GEDI.** NISAR y Sentinel-1 no predijeron la altura del dosel de GEDI bajo los criterios establecidos. La asociación entre el DpRVI y la cobertura de GEDI L2B no alcanzó el umbral definido a priori (rho de 0,119; IC del 95 % de −0,095 a 0,342), aunque el intervalo no descarta una relación moderada.
 - **Productos de NISAR.** El GSLC y el GCOV cumplieron los criterios de intercambiabilidad operacional para las intensidades HH y HV; la conclusión no se extiende a H, alfa y DpRVI.
 - **Detección de cambios.** El log-cociente de HV a 12 días separó débilmente la vegetación flotante del manglar intacto (AUC de 0,609), sin identificar específicamente su desplazamiento.
 
@@ -38,19 +38,20 @@ Macro-F1 fuera de pliegue de Random Forest sobre los mismos 880 puntos, con vali
 | Carpeta o archivo | Contenido |
 |---|---|
 | `CGSM_NISAR_PolSAR_Results.ipynb` | Cuaderno de consulta de los resultados, ordenado por prueba, sin repetir el procesamiento satelital |
-| `scripts/polsar_nisar/` | Procesamiento polarimétrico, contrastes, clasificación, comparación entre sensores y evaluación con GEDI; plan de análisis y preregistros |
+| `scripts/polsar_nisar/` | Procesamiento polarimétrico, contrastes, clasificación, comparación entre sensores y evaluación con GEDI; plan de análisis y protocolos definidos a priori |
 | `scripts/polsar_nisar/preregistros/` | Versiones congeladas del plan de análisis y sus huellas SHA-256 (`huellas.txt`) |
-| `scripts/condicion/` | Coherencia interferométrica por clase (P8) y su preregistro |
-| `scripts/referencias_oficiales/` | Comparación con la cartografía institucional, su preregistro y la documentación de fuentes |
+| `scripts/condicion/` | Coherencia interferométrica por clase (P8) y su protocolo |
+| `scripts/referencias_oficiales/` | Comparación con la cartografía institucional, su protocolo y la documentación de fuentes |
 | `scripts/construir_lab2_cgsm.py` | Cuaderno de GEDI L2B aplicado a la CGSM, usado en P12 |
 | `resultados/polsar_nisar/` | Resultados agregados de los contrastes |
+| `resultados/condicion/` | Contrastes de coherencia interferométrica por clase (P8) |
 | `figuras/` | Figuras del estudio en PNG |
 
 Los productos satelitales, las capas intermedias y los datos por punto no se incluyen. Los scripts que no aparecen en la tabla de flujo son auxiliares o exploratorios.
 
-## Preregistro y trazabilidad
+## Criterios definidos a priori y trazabilidad
 
-Las hipótesis y los criterios de decisión se documentaron antes de cada procesamiento en `scripts/polsar_nisar/PLAN_polsar_nisar_cgsm.md` y en los preregistros específicos (`PREREGISTRO_*.md`). Las versiones congeladas y sus huellas SHA-256 están en `scripts/polsar_nisar/preregistros/`. Se distinguen los contrastes preregistrados, los análisis posteriores a los contrastes iniciales (P10) y los exploratorios (P11c).
+Las hipótesis y los criterios de decisión se documentaron antes de cada procesamiento en `scripts/polsar_nisar/PLAN_polsar_nisar_cgsm.md` y en los protocolos específicos (`PREREGISTRO_*.md`). Las versiones congeladas y sus huellas SHA-256 están en `scripts/polsar_nisar/preregistros/`. Se distinguen los contrastes definidos a priori, los análisis posteriores a los contrastes iniciales (P10) y los exploratorios (P11c).
 
 ## Flujo de procesamiento
 
@@ -60,7 +61,7 @@ Las hipótesis y los criterios de decisión se documentaron antes de cada proces
 | Clasificación en seis clases (P5) | `06_rf_polsar` | `rf_polsar_*.csv` |
 | Detección de cambios con HV (P6) | `26_p6_log_cociente_hv` | `p6_*` |
 | Comparación GSLC y GCOV (P7) | `27_p7_gslc_gcov` | `p7_*` |
-| Coherencia interferométrica (P8) | `condicion/01_coherencia_puntos`, `condicion/03_contrastes_condicion`, `condicion/04_coherencia_clase_unida`, `condicion/17_coherencia_por_clase` | `coherencia_clase_unida.csv`, `coherencia_por_clase.csv` |
+| Coherencia interferométrica (P8) | `condicion/01_coherencia_puntos`, `condicion/03_contrastes_condicion`, `condicion/04_coherencia_clase_unida`, `condicion/17_coherencia_por_clase` | `condicion_contrastes.csv`, `coherencia_clase_unida.csv`, `coherencia_por_clase.csv` |
 | Referencia óptica del mismo día (P9) | `07_planet_nisar` | `planet_nisar_*` |
 | Manglar intacto frente a clase abierta (P10) | `08_p10_intacto_unida` | `p10_intacto_unida.csv` |
 | Cinco clases y comparación con Sentinel-1 (P5b y P3b) | `19_rf_cinco_clases_s1`, `20_p3_cinco_clases`, `25_referencia_optica_mismos_puntos` | `rf_5c_s1_*.csv`, `p3_cinco_clases.csv`, `referencia_optica_mismos_puntos.csv` |
@@ -112,7 +113,7 @@ Las rutas locales de los productos satelitales y de los archivos intermedios deb
 
 ## Reproducibilidad
 
-El repositorio incluye los scripts, los protocolos de preregistro, los resultados agregados y las figuras. La reproducción integral de algunos análisis requiere la muestra de referencia, las imágenes PlanetScope, las observaciones de INVEMAR y los archivos intermedios, que no se distribuyen. Los productos satelitales externos se recuperan de sus fuentes, sujetos a sus condiciones de acceso y uso.
+El repositorio incluye los scripts, los protocolos definidos a priori, los resultados agregados y las figuras. La reproducción integral de algunos análisis requiere la muestra de referencia, las imágenes PlanetScope, las observaciones de INVEMAR y los archivos intermedios, que no se distribuyen. Los productos satelitales externos se recuperan de sus fuentes, sujetos a sus condiciones de acceso y uso.
 
 ## Limitaciones
 
@@ -128,7 +129,7 @@ Este estudio amplía el análisis de retrodispersión en bandas L y C de *Respue
 
 ## Cómo citar
 
-Quintero Fonseca, L. M. (2026). *Discriminación de estados estructurales del manglar en la Ciénaga Grande de Santa Marta mediante polarimetría dual-pol de NISAR en banda L: comparación con Sentinel-1 y datos ópticos*. Universidad Nacional de Colombia. Véase también `CITATION.cff`.
+Quintero Fonseca, L. M. (2026). *Discriminación de estados estructurales del manglar en la Ciénaga Grande de Santa Marta mediante polarimetría dual-pol de NISAR en banda L: comparación con Sentinel-1, Sentinel-2 y AlphaEarth*. Universidad Nacional de Colombia. Véase también `CITATION.cff`.
 
 ## Licencia
 

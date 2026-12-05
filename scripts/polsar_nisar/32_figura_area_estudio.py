@@ -64,8 +64,8 @@ continente = max(partes, key=lambda g: g.area).simplify(0.02)  # solo el territo
 colombia = gpd.GeoSeries([continente], crs=4326)
 
 plt.rcParams["font.family"] = "DejaVu Sans"
-fig = plt.figure(figsize=(9, 8.6), dpi=200)
-ax = fig.add_axes([0.08, 0.17, 0.88, 0.80])
+fig = plt.figure(figsize=(9, 9.2), dpi=200)
+ax = fig.add_axes([0.08, 0.21, 0.88, 0.77])
 ax.set_xlim(ext[0], ext[1])
 ax.set_ylim(ext[2], ext[3])
 cx.add_basemap(ax, crs="EPSG:4326", source=cx.providers.Esri.WorldImagery, attribution=False, zoom=11)
@@ -75,45 +75,48 @@ aoi.boundary.plot(ax=ax, color="#ff5a36", lw=1.6, zorder=3)
 ventana.boundary.plot(ax=ax, color="#ffd84d", lw=1.4, ls="--", zorder=4)
 ax.scatter(pts.lon, pts.lat, s=3, c="white", lw=0, alpha=0.8, zorder=5)
 ax.scatter(inv.lon, inv.lat, s=34, marker="^", c="#ff2bd6", edgecolor="black", lw=0.5, zorder=6)
-for txt, lon, lat in [("Caribbean Sea", -74.55, 11.06), ("Ciénaga Grande", -74.42, 10.86),
-                      ("Complejo Pajarales", -74.64, 10.84), ("Magdalena River", -74.80, 10.80)]:
-    ax.text(lon, lat, txt, color="white", fontsize=9, style="italic", ha="center",
+for txt, lon, lat in [("Mar Caribe", -74.55, 11.06), ("Ciénaga Grande", -74.42, 10.86),
+                      ("Complejo Pajarales", -74.64, 10.84), ("Río Magdalena", -74.80, 10.80)]:
+    ax.text(lon, lat, txt, color="white", fontsize=12, style="italic", ha="center",
             bbox=dict(boxstyle="round,pad=0.2", fc="black", ec="none", alpha=0.35), zorder=7)
 ax.set_aspect(1 / np.cos(np.radians(10.8)))
-ax.tick_params(labelsize=8)
-ax.set_xlabel("Longitude (°)", fontsize=9)
-ax.set_ylabel("Latitude (°)", fontsize=9)
+ax.tick_params(labelsize=11)
+from matplotlib.ticker import FuncFormatter
+for eje in (ax.xaxis, ax.yaxis):
+    eje.set_major_formatter(FuncFormatter(lambda v, p: ("%g" % v).replace(".", ",").replace("-", "−")))
+ax.set_xlabel("Longitud (°)", fontsize=12)
+ax.set_ylabel("Latitud (°)", fontsize=12)
 
 # Escala de 10 km y norte
 lat_m = ext[2] + 0.03
 dlon = 10 / (111.32 * np.cos(np.radians(lat_m)))
 xb = ext[1] - 0.04 - dlon
 ax.add_patch(Rectangle((xb, lat_m), dlon, 0.004, color="white", zorder=8))
-ax.text(xb + dlon / 2, lat_m + 0.008, "10 km", color="white", ha="center", fontsize=9, zorder=8)
+ax.text(xb + dlon / 2, lat_m + 0.008, "10 km", color="white", ha="center", fontsize=12, zorder=8)
 ax.annotate("N", xy=(ext[1] - 0.03, ext[3] - 0.03), xytext=(ext[1] - 0.03, ext[3] - 0.075),
-            color="white", ha="center", fontsize=11, fontweight="bold",
+            color="white", ha="center", fontsize=14, fontweight="bold",
             arrowprops=dict(arrowstyle="-|>", color="white", lw=1.5), zorder=8)
 
 # Recuadro de Colombia
-ins = fig.add_axes([0.085, 0.175, 0.15, 0.23])
+ins = fig.add_axes([0.085, 0.215, 0.15, 0.22])
 colombia.plot(ax=ins, color="#e8e2d6", edgecolor="#555", lw=0.5)
 ins.add_patch(Rectangle((ext[0], ext[2]), ext[1] - ext[0], ext[3] - ext[2], fill=False, ec="#ff5a36", lw=1.5))
 ins.set_xticks([]); ins.set_yticks([])
 ins.set_facecolor("#cfe3ee")
 ins.set_xlim(-80, -66.5); ins.set_ylim(-4.5, 13)
-ins.text(-73, 4, "Colombia", fontsize=7, ha="center", color="#333")
+ins.text(-73, 4, "Colombia", fontsize=10, ha="center", color="#333")
 
 # Leyenda fuera del mapa
 handles = [
-    Line2D([], [], color="#ff5a36", lw=1.8, label="Area of interest (2,042 km²)"),
-    Patch(color="#39d98a", alpha=0.7, label="Mangrove (GMW v3, 2020)"),
-    Line2D([], [], color="#ffd84d", lw=1.6, ls="--", label="16 km detail window (NISAR figures)"),
+    Line2D([], [], color="#ff5a36", lw=1.8, label="Área de interés (2.042 km²)"),
+    Patch(color="#39d98a", alpha=0.7, label="Manglar (GMW v3, 2020)"),
+    Line2D([], [], color="#ffd84d", lw=1.6, ls="--", label="Ventana de detalle de 16 km (figuras de NISAR)"),
     Line2D([], [], marker="o", ls="", color="#888", markerfacecolor="white", markersize=4,
-           label=f"Reference sample ({len(pts)} points)"),
+           label=f"Muestra de referencia ({len(pts)} puntos)"),
     Line2D([], [], marker="^", ls="", markerfacecolor="#ff2bd6", markeredgecolor="black", markersize=7,
-           label=f"INVEMAR field plots ({len(inv)})"),
+           label=f"Parcelas de campo de INVEMAR ({len(inv)})"),
 ]
-fig.legend(handles=handles, loc="lower center", ncol=3, fontsize=8.5, frameon=False, bbox_to_anchor=(0.52, 0.02))
-fig.text(0.96, 0.135, "Imagery: Esri World Imagery", fontsize=6.5, color="#666", ha="right")
+fig.legend(handles=handles, loc="lower center", ncol=2, fontsize=11.5, frameon=False, bbox_to_anchor=(0.52, 0.02))
+fig.text(0.96, 0.165, "Imagen: Esri World Imagery", fontsize=9, color="#666", ha="right")
 fig.savefig(OUT, dpi=200, facecolor="white")
 print("escrito:", OUT)

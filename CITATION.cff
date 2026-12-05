@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Si utiliza este repositorio, cítelo como se indica a continuación."
-title: "Discriminación de estados estructurales del manglar en la Ciénaga Grande de Santa Marta mediante polarimetría dual-pol de NISAR en banda L: comparación con Sentinel-1 y datos ópticos"
+title: "Discriminación de estados estructurales del manglar en la Ciénaga Grande de Santa Marta mediante polarimetría dual-pol de NISAR en banda L: comparación con Sentinel-1, Sentinel-2 y AlphaEarth"
 authors:
   - family-names: "Quintero Fonseca"
     given-names: "Lina María"
